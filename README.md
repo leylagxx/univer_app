@@ -42,6 +42,17 @@ while integrating essential university services into a single mobile platform.
 - Enhance performance and scalability for large student groups  
 - Implement role-based access and advanced security features  
 
+## Screenshots
+
+![Screenshot](images/Picture1.png)
+![Screenshot](images/Picture2.png)
+![Screenshot](images/Picture3.png)
+![Screenshot](images/Picture4png.png)
+![Screenshot](images/Picture5.png)
+![Screenshot](images/Picture6.png)
+![Screenshot](images/Picture8.png)
+![Screenshot](images/Picture90.png)
+
 ## Contact
 
 For questions or collaboration, please contact:  
